@@ -233,9 +233,14 @@ section{padding:84px 24px}
 .qb-head h3{font-size:1.3rem;font-weight:700;position:relative;z-index:1}
 .qb-head p{font-size:.83rem;color:rgba(255,255,255,.8);margin-top:6px;position:relative;z-index:1}
 .qb-body{background:var(--gl);padding:22px}
-.qb-item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--gm);font-size:.86rem;color:var(--tm)}
+.qb-item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--gm);font-size:.86rem;color:var(--tm);text-decoration:none}
 .qb-item:last-child{border-bottom:none}
 .qb-item::before{content:'→';color:var(--teal);font-weight:700;flex-shrink:0}
+a.qb-item{color:var(--navy);font-weight:500;cursor:pointer}
+a.qb-item:hover{color:var(--teal)}
+.qb-soon{opacity:.55;cursor:default}
+.qb-soon::before{content:'→';color:#ccc !important}
+.soon-tag{margin-left:auto;font-size:.7rem;background:#f0f0f0;color:#999;padding:2px 7px;border-radius:10px;font-weight:500}
 
 /* FAQ */
 #faq{background:var(--gl)}
@@ -764,11 +769,11 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:56px 24px 
           <p>Dokumente dhe informacion publik</p>
         </div>
         <div class="qb-body">
-          <div class="qb-item">Rregullorja e brendshme shkollore</div>
-          <div class="qb-item">Planet vjetore të mësimit</div>
-          <div class="qb-item">Rezultatet e nxënësve</div>
-          <div class="qb-item">Buxheti dhe shpenzimet</div>
-          <div class="qb-item">Raportet vjetore të shkollës</div>
+          <a class="qb-item" href="rregullorja-brendshme-2026.pdf" target="_blank">Rregullorja e brendshme shkollore</a>
+          <a class="qb-item" href="plani-vjetor-2026-2027.pdf" target="_blank">Plani Vjetor 2026–2027</a>
+          <a class="qb-item" href="plani-afatmesem-2026-2030.pdf" target="_blank">Plani Afatmesëm 2026–2030</a>
+          <div class="qb-item qb-soon">Rezultatet e nxënësve <span class="soon-tag">Duke ardhur</span></div>
+          <div class="qb-item qb-soon">Buxheti dhe shpenzimet <span class="soon-tag">Duke ardhur</span></div>
         </div>
       </div>
       <div class="qb-card">
@@ -995,7 +1000,7 @@ footer{background:var(--navy-dark);color:rgba(255,255,255,.7);padding:56px 24px 
       </ul></div>
     </div>
     <div class="fbot">
-      <span>© 2025 Shkolla e Mesme Profesionale "Nazmi Rushiti" · Peshkopi, Dibër</span>
+      <span>© 2026 Shkolla e Mesme Profesionale "Nazmi Rushiti" · Peshkopi, Dibër</span>
       <span>Ndërtuar me ❤️ për komunitetin e Dibrës</span>
     </div>
   </div>
